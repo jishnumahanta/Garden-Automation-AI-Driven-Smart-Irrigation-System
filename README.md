@@ -168,5 +168,5 @@ Building intelligent systems & calm UX.
 
 ## 📜 License
 
-MIT License (or preferred open-source license)
+MIT License 
 
